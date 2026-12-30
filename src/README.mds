@@ -6,60 +6,60 @@ doc "Awesome Cassandra" {
 
 toc = auto
   section "Libraries and Clients" {
-    | - [DataStax Java Driver](https://github.com/datastax/java-driver) - The official Java driver for Apache Cassandra by DataStax.
-    | - [Python Cassandra Driver (cassandra-driver)](https://github.com/datastax/python-driver) - The official Python driver for Apache Cassandra.
-    | - [Node.js Cassandra Driver](https://github.com/datastax/nodejs-driver) - The official Node.js driver for Apache Cassandra.
-    | - [GoCQL](https://github.com/gocql/gocql) - A native Go driver for Apache Cassandra.
-    | - [Cassandra JDBC Driver](https://github.com/datastax/cassandra-jdbc) - A JDBC driver for connecting to Apache Cassandra.
-    | - [Phantom](https://github.com/outworkers/phantom) - A Scala driver and DSL for Apache Cassandra.
+    | - [DataStax Java Driver](https://github.com/datastax/java-driver) — The official Java driver for Apache Cassandra by DataStax.
+    | - [Python Cassandra Driver (cassandra-driver)](https://github.com/datastax/python-driver) — The official Python driver for Apache Cassandra.
+    | - [Node.js Cassandra Driver](https://github.com/datastax/nodejs-driver) — The official Node.js driver for Apache Cassandra.
+    | - [GoCQL](https://github.com/gocql/gocql) — A native Go driver for Apache Cassandra.
+    | - [Cassandra JDBC Driver](https://github.com/datastax/cassandra-jdbc) — A JDBC driver for connecting to Apache Cassandra.
+    | - [Phantom](https://github.com/outworkers/phantom) — A Scala driver and DSL for Apache Cassandra.
   }
 
   section "GUI Tools" {
-    | - [DataStax Studio](https://www.datastax.com/products/datastax-studio) - A web-based development environment for Apache Cassandra and DataStax.
-    | - [TablePlus](https://tableplus.com/) - A modern, native GUI tool for PostgreSQL, MySQL, and Cassandra.
-    | - [DBeaver](https://dbeaver.io/) - A universal database tool that supports Apache Cassandra.
-    | - [DBVisualizer](https://www.dbvis.com/) - A database management tool that supports Apache Cassandra.
-    | - [NoSQL Workbench](https://aws.amazon.com/nosql-workbench/) - A visual design tool for NoSQL databases, including support for Apache Cassandra.
+    | - [DataStax Studio](https://www.datastax.com/products/datastax-studio) — A web-based development environment for Apache Cassandra and DataStax.
+    | - [TablePlus](https://tableplus.com/) — A modern, native GUI tool for PostgreSQL, MySQL, and Cassandra.
+    | - [DBeaver](https://dbeaver.io/) — A universal database tool that supports Apache Cassandra.
+    | - [DBVisualizer](https://www.dbvis.com/) — A database management tool that supports Apache Cassandra.
+    | - [NoSQL Workbench](https://aws.amazon.com/nosql-workbench/) — A visual design tool for NoSQL databases, including support for Apache Cassandra.
   }
 
   section "Backup and Migration" {
-    | - [Cassandra Backup Guide](https://cassandra.apache.org/_/backup_restore.html) - Official documentation on backup and restore strategies for Apache Cassandra.
-    | - [Cassandra Snapshot](https://cassandra.apache.org/_/snapshots.html) - The built-in snapshot feature for backing up Cassandra tables.
-    | - [Medusa](https://github.com/thelastpickle/cassandra-medusa) - A backup and restore tool for Apache Cassandra.
-    | - [Apache Sqoop](https://sqoop.apache.org/) - A tool for migrating data between Apache Cassandra and relational databases.
-    | - [Cassandra Migration](https://github.com/adolfojunior/cassandra-migration) - A database migration tool for Apache Cassandra, inspired by Flyway.
+    | - [Cassandra Backup Guide](https://cassandra.apache.org/_/backup_restore.html) — Official documentation on backup and restore strategies for Apache Cassandra.
+    | - [Cassandra Snapshot](https://cassandra.apache.org/_/snapshots.html) — The built-in snapshot feature for backing up Cassandra tables.
+    | - [Medusa](https://github.com/thelastpickle/cassandra-medusa) — A backup and restore tool for Apache Cassandra.
+    | - [Apache Sqoop](https://sqoop.apache.org/) — A tool for migrating data between Apache Cassandra and relational databases.
+    | - [Cassandra Migration](https://github.com/adolfojunior/cassandra-migration) — A database migration tool for Apache Cassandra, inspired by Flyway.
   }
 
   section "Optimization and Monitoring" {
-    | - [nodetool](https://cassandra.apache.org/doc/latest/tools/nodetool.html) - A built-in command-line tool for monitoring and managing Cassandra nodes.
-    | - [Cassandra Reaper](https://github.com/thelastpickle/cassandra-reaper) - A tool for managing and scheduling repairs in Apache Cassandra.
-    | - [Prometheus and Grafana](https://prometheus.io/) - Use Prometheus for metrics collection and Grafana for visualizing Cassandra performance.
-    | - [Dynatrace](https://www.dynatrace.com/) - An application performance monitoring tool with support for Apache Cassandra.
-    | - [New Relic](https://newrelic.com/) - A monitoring and observability platform with plugins for Cassandra.
+    | - [nodetool](https://cassandra.apache.org/doc/latest/tools/nodetool.html) — A built-in command-line tool for monitoring and managing Cassandra nodes.
+    | - [Cassandra Reaper](https://github.com/thelastpickle/cassandra-reaper) — A tool for managing and scheduling repairs in Apache Cassandra.
+    | - [Prometheus and Grafana](https://prometheus.io/) — Use Prometheus for metrics collection and Grafana for visualizing Cassandra performance.
+    | - [Dynatrace](https://www.dynatrace.com/) — An application performance monitoring tool with support for Apache Cassandra.
+    | - [New Relic](https://newrelic.com/) — A monitoring and observability platform with plugins for Cassandra.
   }
 
   section "Replication and Clustering" {
-    | - [Cassandra Replication](https://cassandra.apache.org/doc/latest/architecture/replication.html) - Official documentation on data replication in Cassandra.
-    | - [Cassandra Clustering](https://cassandra.apache.org/doc/latest/architecture/distributed.html) - An overview of Cassandra's distributed architecture and clustering capabilities.
-    | - [Cassandra Multi-DC Replication](https://cassandra.apache.org/doc/latest/architecture/multidc.html) - Best practices for setting up multi-data center replication in Cassandra.
-    | - [Cassandra Sidecar](https://github.com/datastax/cassandra-sidecar) - A sidecar project for Apache Cassandra, providing additional operational capabilities.
-    | - [Elassandra](https://github.com/strapdata/elassandra) - A fork of Cassandra that integrates Elasticsearch for real-time search and analytics.
+    | - [Cassandra Replication](https://cassandra.apache.org/doc/latest/architecture/replication.html) — Official documentation on data replication in Cassandra.
+    | - [Cassandra Clustering](https://cassandra.apache.org/doc/latest/architecture/distributed.html) — An overview of Cassandra's distributed architecture and clustering capabilities.
+    | - [Cassandra Multi-DC Replication](https://cassandra.apache.org/doc/latest/architecture/multidc.html) — Best practices for setting up multi-data center replication in Cassandra.
+    | - [Cassandra Sidecar](https://github.com/datastax/cassandra-sidecar) — A sidecar project for Apache Cassandra, providing additional operational capabilities.
+    | - [Elassandra](https://github.com/strapdata/elassandra) — A fork of Cassandra that integrates Elasticsearch for real-time search and analytics.
   }
 
   section "Data Modeling and Design" {
-    | - [Data Modeling Guide](https://cassandra.apache.org/doc/latest/data_modeling/) - Official documentation on data modeling best practices in Apache Cassandra.
-    | - [Cassandra Query Language (CQL)](https://cassandra.apache.org/doc/latest/cql/index.html) - The official reference guide for the Cassandra Query Language.
-    | - [Cassandra Anti-Patterns](https://cassandra.apache.org/doc/latest/data_modeling/anti-patterns.html) - Common mistakes to avoid in Cassandra data modeling.
-    | - [NoSQLBench](https://github.com/nosqlbench/nosqlbench) - A benchmarking tool for modeling and performance testing in Apache Cassandra.
-    | - [Cassandra Schema Design Tips](https://www.datastax.com/blog/cassandra-schema-design-best-practices) - A guide to designing efficient schemas in Cassandra.
+    | - [Data Modeling Guide](https://cassandra.apache.org/doc/latest/data_modeling/) — Official documentation on data modeling best practices in Apache Cassandra.
+    | - [Cassandra Query Language (CQL)](https://cassandra.apache.org/doc/latest/cql/index.html) — The official reference guide for the Cassandra Query Language.
+    | - [Cassandra Anti-Patterns](https://cassandra.apache.org/doc/latest/data_modeling/anti-patterns.html) — Common mistakes to avoid in Cassandra data modeling.
+    | - [NoSQLBench](https://github.com/nosqlbench/nosqlbench) — A benchmarking tool for modeling and performance testing in Apache Cassandra.
+    | - [Cassandra Schema Design Tips](https://www.datastax.com/blog/cassandra-schema-design-best-practices) — A guide to designing efficient schemas in Cassandra.
   }
 
   section "Learning Resources" {
-    | - [Apache Cassandra Documentation](https://cassandra.apache.org/doc/latest/) - The official Apache Cassandra documentation.
-    | - [DataStax Academy](https://academy.datastax.com/) - Free courses and certifications for Apache Cassandra.
-    | - [Cassandra Tutorial](https://www.tutorialspoint.com/cassandra/index.htm) - A comprehensive guide for learning Apache Cassandra.
-    | - [Cassandra Blog](https://www.datastax.com/blog/category/cassandra) - Articles and tutorials on Apache Cassandra by DataStax.
-    | - [The Last Pickle](https://thelastpickle.com/) - A blog with in-depth articles on Apache Cassandra.
+    | - [Apache Cassandra Documentation](https://cassandra.apache.org/doc/latest/) — The official Apache Cassandra documentation.
+    | - [DataStax Academy](https://academy.datastax.com/) — Free courses and certifications for Apache Cassandra.
+    | - [Cassandra Tutorial](https://www.tutorialspoint.com/cassandra/index.htm) — A comprehensive guide for learning Apache Cassandra.
+    | - [Cassandra Blog](https://www.datastax.com/blog/category/cassandra) — Articles and tutorials on Apache Cassandra by DataStax.
+    | - [The Last Pickle](https://thelastpickle.com/) — A blog with in-depth articles on Apache Cassandra.
   }
 
   section "Books" {
@@ -71,11 +71,11 @@ toc = auto
   }
 
   section "Community" {
-    | - [Apache Cassandra Mailing Lists](https://cassandra.apache.org/community/mailing_lists.html) - Official mailing lists for Apache Cassandra discussions.
-    | - [Reddit: r/Cassandra](https://www.reddit.com/r/Cassandra/) - A subreddit for Apache Cassandra discussions and questions.
-    | - [Stack Overflow: Cassandra](https://stackoverflow.com/questions/tagged/cassandra) - A Q&A site for Apache Cassandra-related questions.
-    | - [Cassandra Slack](https://cassandra.apache.org/community/slack.html) - Join the Apache Cassandra Slack community for discussions and support.
-    | - [Planet Cassandra](https://planetcassandra.org/) - A blog aggregator for Apache Cassandra news and updates.
+    | - [Apache Cassandra Mailing Lists](https://cassandra.apache.org/community/mailing_lists.html) — Official mailing lists for Apache Cassandra discussions.
+    | - [Reddit: r/Cassandra](https://www.reddit.com/r/Cassandra/) — A subreddit for Apache Cassandra discussions and questions.
+    | - [Stack Overflow: Cassandra](https://stackoverflow.com/questions/tagged/cassandra) — A Q&A site for Apache Cassandra-related questions.
+    | - [Cassandra Slack](https://cassandra.apache.org/community/slack.html) — Join the Apache Cassandra Slack community for discussions and support.
+    | - [Planet Cassandra](https://planetcassandra.org/) — A blog aggregator for Apache Cassandra news and updates.
   }
 
   section "Contribute" {
